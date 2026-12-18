@@ -1,0 +1,17 @@
+{
+  "title": "图像查看器 / raw-01.png",
+  "sub": "光学传感器原始灰度采样 · 非照片",
+  "image": "assets/img/raw-01.png",
+  "caption": "干涉图样（条纹序列）",
+  "meta": [
+    ["SamplingWindow", "04"],
+    ["Peak", "0.041"],
+    ["Note", "count stripes, not brightness"],
+    ["Source", "optical sensor / raw grayscale sample"],
+    ["Timestamp", "基准年 03-17 09:41"],
+    ["Format", "PNG / 8-bit grayscale"],
+    ["Dimensions", "288 × 180"]
+  ],
+  "footer": "属性面板只列元数据。图像不以亮度计数。",
+  "note": "干涉图样以条纹计数，不以亮度计数。"
+}

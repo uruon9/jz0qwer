@@ -1,0 +1,44 @@
+{
+  "station": "基准-0 / 观测站 · 本地工作机",
+  "wallpaper": "assets/img/wallpaper.svg",
+  "icons": [
+    {"id":"credential","label":"交接凭证.txt","kind":"note","mode":"ready","glyph":"TXT"},
+    {"id":"terminal","label":"校准终端","kind":"terminal","mode":"ready","glyph":"TRM","locked":true},
+    {"id":"filemgr","label":"文件管理器","kind":"filemgr","mode":"ready","glyph":"DIR"},
+    {"id":"image","label":"图像查看器","kind":"image","mode":"ready","glyph":"IMG"},
+    {"id":"editor","label":"文本编辑器","kind":"editor","mode":"ready","glyph":"EDT"},
+    {"id":"mail","label":"邮件客户端","kind":"mail","mode":"ready","glyph":"MSG"},
+    {"id":"clock","label":"时钟同步","kind":"clock","mode":"ready","glyph":"CLK"},
+    {"id":"oldver","label":"旧版本/","kind":"oldver","mode":"decoy","glyph":"DIR"},
+    {"id":"photo","label":"设备照片.png","kind":"photo","mode":"ready","glyph":"IMG"},
+    {"id":"trash","label":"回收站","kind":"trash","mode":"decoy","glyph":"BIN"}
+  ],
+  "credential": {
+    "title": "交接凭证.txt",
+    "sub": "未归档会话 / 文本编辑器 · 只读",
+    "lines": [
+      "未归档会话 / 交接便签",
+      "",
+      "  账号  visitor",
+      "  口令  b0-handover",
+      "",
+      "权限：只读。",
+      "会话有效期：未设定。",
+      "",
+      "[本页无其他内容]"
+    ],
+    "user": "visitor",
+    "pass": "b0-handover"
+  },
+  "decoy": {
+    "oldver": "[空目录] 旧版本/ 无当前会话可读取的文件。",
+    "photo": "[无预览] 设备照片.png 不包含可解析的采样元数据。",
+    "trash": "[空] 回收站没有可还原的对象。",
+    "placeholder": "模块未挂载于当前终端会话。"
+  },
+  "taskbar": {
+    "brand": "基准-0 / 本地工作机",
+    "perm": "PERM: —",
+    "frame": "FRAME: 基准-0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "raw / 光学传感器原始采样",
+  "rev": "灰度采样 · 干涉图样 · 非照片",
+  "image": "assets/img/raw-01.png",
+  "caption": "raw-01.png / 干涉图样（条纹序列）",
+  "meta": [
+    "SamplingWindow : 04",
+    "Peak           : 0.041",
+    "Note           : count stripes, not brightness",
+    "Source         : optical sensor / raw grayscale sample"
+  ],
+  "footer": "干涉图样以条纹计数，不以亮度计数。",
+  "syntax": "raw / raw --export",
+  "export": [
+    "[SYS] raw-01.export 已生成。",
+    "隐藏注释：错位条纹序号 = 偏移量字段的校验位",
+    "第 4 条条纹错位。采样窗口 04。峰值 0.041。",
+    "base 偏移量字段要求「校验位:偏移量」格式。"
+  ]
+}

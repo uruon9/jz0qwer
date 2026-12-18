@@ -1,0 +1,18 @@
+{
+  "title": "完整性校验 · 按文件列表顺序",
+  "rows": [
+    {"file":"logs/0201.log","sum":"7c9a41e0","state":"一致","note":""},
+    {"file":"logs/0202.log","sum":"7c9a41e0","state":"一致","note":""},
+    {"file":"logs/0203.log","sum":"7c9a41e0","state":"一致","note":""},
+    {"file":"logs/0204.log","sum":"7c9a41e0","state":"一致","note":""},
+    {"file":"logs/0205.log","sum":"7c9a41e0","state":"一致","note":""},
+    {"file":"logs/0206.log","sum":"7c9a41e0","state":"一致","note":""},
+    {"file":"logs/0207.log","sum":"7c9a41e0","state":"一致","note":""},
+    {"file":"logs/0208.log","sum":"6c02d8a4","state":"不一致","note":"handover"},
+    {"file":"logs/0209.log","sum":"7c9a41e0","state":"一致","note":""},
+    {"file":"shards/node-11.json","sum":"2b8f0c31","state":"一致","note":""},
+    {"file":"shards/node-07.json","sum":"9d13aa54","state":"一致","note":""},
+    {"file":"shards/node-13.json","sum":"4e77bb17","state":"一致","note":""}
+  ],
+  "footer": "校验完成。一致性以文件列表顺序为准。"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "storage / 文件存储区",
+  "rev": "离线挂载 · 3 个对象",
+  "rows": [
+    {
+      "name": "report-0208.pdf",
+      "size": "42 KB",
+      "state": "可读",
+      "note": "校准报告（含隐藏注释）"
+    },
+    {
+      "name": "sample-04.raw",
+      "size": "6 KB",
+      "state": "可读",
+      "note": "探头原始采样文件"
+    },
+    {
+      "name": "offline.bak",
+      "size": "11 KB",
+      "state": "需要口令",
+      "note": "离线备份记录"
+    }
+  ],
+  "footer": "口令为三位数字，不含小数点。附件元数据不参与完整性校验。",
+  "syntax": "storage / storage open <文件名> <口令> / storage view <文件名>",
+  "locked": {
+    "offline.bak": {
+      "key": "147",
+      "lines": [
+        "[SYS] 口令校验通过。offline.bak 已展开。",
+        "交接说明（缺页）：",
+        "",
+        "交接说明分散在三个节点，按首次校准时间顺序读取。",
+        "",
+        "[本页末尾有裁切痕迹]"
+      ]
+    }
+  },
+  "view": {
+    "sample-04.raw": [
+      "sample-04.raw / 探头 node 04 原始采样",
+      "峰值 0.041　收敛阈值 0.040　差值 +0.004",
+      "光学采样索引：raw-01.png"
+    ],
+    "report-0208.pdf": [
+      "report-0208.pdf / 校准报告",
+      "采样窗口 0208 未生成报告。状态：等待操作员确认。",
+      "隐藏注释：采样窗口 04 / 峰值 0.041"
+    ]
+  }
+}

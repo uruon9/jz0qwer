@@ -1,0 +1,117 @@
+{
+  "title": "本地对象 / 只读镜像",
+  "syntax": {
+    "ls": "ls [目录]",
+    "cat": "cat <文件名>",
+    "grep": "grep <关键词>",
+    "diff": "diff <对象A> <对象B>"
+  },
+  "dirs": [
+    {
+      "name": "diary/",
+      "note": "交接遗留记录 · 需要 operator 权限",
+      "locked": true
+    },
+    {
+      "name": "reports/",
+      "note": "校准报告归档"
+    },
+    {
+      "name": "samples/",
+      "note": "探头原始采样"
+    },
+    {
+      "name": "export/",
+      "note": "导出物落点（桌面文件管理器同步）"
+    },
+    {
+      "name": "旧版本/",
+      "note": "空目录"
+    }
+  ],
+  "files": {
+    "交接凭证.txt": [
+      "未归档会话 / 交接便签",
+      "  账号  visitor",
+      "  口令  b0-handover",
+      "权限：只读。会话有效期：未设定。"
+    ],
+    "临时笔记.txt": [
+      "1. 收敛阈值与偏移增量的差，比手册上写的更窄。",
+      "2. 时间同步日志里那一栏，从来没有人复核过。",
+      "3. 导出文件时记得看一眼注释栏。",
+      "4. 旧公式还在 config.old 里，被注释掉了，别删。",
+      "（以下被划掉）",
+      "5. 如果两条线同时存在，观测者会变成什么？"
+    ],
+    "config.old": [
+      "# 基准-0 / 原始参数（旧版本，已停用）",
+      "BASE_ID        = 基准-0",
+      "OFFSET_INC     = +0.037",
+      "CONVERGE_LIMIT = 0.040",
+      "CALIB_MODE     = manual-confirm",
+      "# AUTO_SYNC    = enabled        # 旧版曾考虑自动校准，未采用",
+      "# VOTE_LOG     = disabled       # 不记录操作员身份",
+      "# NOTE: 保留注释以便日后复核，勿删。"
+    ],
+    "handbook.txt": [
+      "手册不解释任何东西。若必须，可用 hint 1 / 2 / 3。",
+      "完整性以末位为准。",
+      "干涉图样以条纹计数，不以亮度计数。"
+    ]
+  },
+  "corpus": [
+    "偏差增量：+0.037",
+    "本次校准完成，分支已收敛",
+    "偏移特征稳定，无异常告警",
+    "备注：偏移方向持续一致，来源无法定位",
+    "收敛阈值 0.040",
+    "采样窗口 0208 未生成报告。状态：等待操作员确认。",
+    "校准不是测量，是投票。",
+    "基准本身，没有真理。",
+    "干涉图样以条纹计数，不以亮度计数。",
+    "完整性以末位为准。",
+    "node 04 差值 +0.004，超出收敛阈值 0.040",
+    "时间轴顺序：03-14 < 07-02 < 11-26",
+    "自动校准程序状态请以 clock 模块输出为准"
+  ],
+  "diff": {
+    "config.old|base": [
+      "[DIFF] config.old  ↔  现行 base 参数",
+      "  OFFSET_INC      +0.037  =  +0.037",
+      "  CONVERGE_LIMIT  0.040   =  0.040",
+      "  CALIB_MODE      manual-confirm  =  manual-confirm",
+      "  AUTO_SYNC       (注释掉)  ≠  (现行不列出)",
+      "  结论：现行参数未引入新项。"
+    ],
+    "sensor|base": [
+      "[DIFF] sensor 读数  ↔  base 收敛阈值",
+      "  node 04   +0.041",
+      "  阈值      0.040",
+      "  差值      +0.004（相对偏移增量 +0.037）",
+      "  结论：超出阈值，但系统未标记异常。"
+    ],
+    "clock|log": [
+      "[DIFF] 全局时间基准  ↔  日志时间轴",
+      "  相差 1 个采样周期",
+      "  索引 0208 保留，未写入校准记录",
+      "  结论：不等价，但差值在容差内。"
+    ]
+  },
+  "fallbackDiff": "[DIFF] 无该对象对比记录。可用：diff config.old base / diff sensor base / diff clock log",
+  "noFile": "无该可读对象：",
+  "lockedFile": "对象受权限校验保护。需要 operator 权限。",
+  "readOnly": "本地对象为只读镜像，不产生提交操作。",
+  "diaryList": [
+    "diary/02-03.txt",
+    "diary/02-19.txt",
+    "diary/03-02.txt",
+    "diary/03-08.txt",
+    "diary/03-11.txt",
+    "diary/03-14.txt",
+    "diary/03-17.txt",
+    "diary/03-19.txt",
+    "diary/03-20.txt",
+    "diary/03-21.txt"
+  ]
+}

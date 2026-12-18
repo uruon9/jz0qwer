@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<!-- 基准-0 / 后台终端 · 会话未归档 -->
+<!-- 交接流程由终端打开时自动运行，不解释、不引导、不替你做决定 -->
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>基准-0 / 后台终端</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="crt" aria-hidden="true"></div>
+<div id="vignette" aria-hidden="true"></div>
+
+<div id="shell">
+
+  <header id="statusbar">
+    <span class="sb-left"><span class="led"></span>基准-0 / 后台终端</span>
+    <span class="sb-mid">会话 <b id="sb-session">未归档</b></span>
+    <span class="sb-right">
+      <span id="sb-perm" class="perm">L1 visitor</span>
+      <span class="sb-sep">│</span>
+      <span id="sb-auto" class="autoon">AUTO ON</span>
+      <span class="sb-sep">│</span>
+      <span id="sb-frame" class="frame">FRAME 基准-0</span>
+      <span class="sb-sep">│</span>
+      <span id="sb-clock">--:--:--</span>
+      <span class="sb-sep">│</span>
+      <span class="link">链路稳定</span>
+    </span>
+  </header>
+
+  <main id="screen">
+    <div id="output" role="log" aria-live="polite"></div>
+
+    <div id="inputline" class="hidden">
+      <span id="prompt">visitor@b0:~$</span>
+      <input id="cmd" type="text" autocomplete="off" autocapitalize="off"
+             autocorrect="off" spellcheck="false" aria-label="终端命令输入">
+      <span id="caret" aria-hidden="true"></span>
+    </div>
+  </main>
+
+  <footer id="footbar">
+    <span>全部人名、机构、编号与日志均为虚构。本页不索取你的任何真实信息。建议用电脑打开。</span>
+    <button id="helpbtn" type="button" title="提示入口">?</button>
+  </footer>
+
+</div>
+
+<!-- 空凭证登录框：凭证在桌面「交接凭证.txt」里，这里不显示答案、不指路 -->
+<div id="modal" class="modal-wrap">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-bar"><span>系统提示</span><span>NOTICE / 001</span></div>
+    <div class="modal-body">
+      <div id="modal-title" class="modal-title">检测到未归档终端会话。</div>
+      <p class="modal-p">输入交接凭证。</p>
+      <div class="login-fields">
+        <label>账号 <input id="login-user" type="text" autocomplete="off" autocapitalize="off"
+                          autocorrect="off" spellcheck="false" aria-label="账号"></label>
+        <label>口令 <input id="login-pass" type="text" autocomplete="off" autocapitalize="off"
+                          autocorrect="off" spellcheck="false" aria-label="口令"></label>
+      </div>
+      <div id="login-err" class="login-err" role="alert"></div>
+      <button id="enter" type="button">[ 进入终端 ]</button>
+      <p class="modal-fine">全部人名、机构、编号与日志均为虚构。本页不索取你的任何真实信息。<br>建议用电脑打开。</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

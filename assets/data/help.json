@@ -1,0 +1,152 @@
+{
+  "title": "基准-0 / 后台终端 · 命令说明",
+  "rev": "手册版本 H-09 · 交接后未修订",
+  "sections": [
+    {
+      "title": "当前会话已挂载模块",
+      "rows": [
+        {
+          "cmd": "help",
+          "desc": "显示本手册",
+          "syntax": "help"
+        },
+        {
+          "cmd": "auth",
+          "desc": "查看当前权限与可用命令",
+          "syntax": "auth / auth elevate <凭证>"
+        },
+        {
+          "cmd": "log",
+          "desc": "校准记录检索",
+          "syntax": "log --time 0208 / --node 04 / --q 关键词 / --export 0208"
+        },
+        {
+          "cmd": "sensor",
+          "desc": "多组探头实时读数",
+          "syntax": "sensor / sensor --node 04"
+        },
+        {
+          "cmd": "clock",
+          "desc": "全局时间基准与时间同步校验",
+          "syntax": "clock / clock --auto off <sync-token>"
+        },
+        {
+          "cmd": "alert",
+          "desc": "系统告警消息队列",
+          "syntax": "alert / alert --archive"
+        },
+        {
+          "cmd": "verify",
+          "desc": "校验日志与配置文件完整性",
+          "syntax": "verify"
+        },
+        {
+          "cmd": "storage",
+          "desc": "文件存储区与离线附件",
+          "syntax": "storage / storage open <文件名> <口令> / storage view <文件名>"
+        },
+        {
+          "cmd": "raw",
+          "desc": "光学传感器灰度采样",
+          "syntax": "raw / raw --export"
+        },
+        {
+          "cmd": "curl",
+          "desc": "拉取远端节点隐藏分片（fetch 为别名）",
+          "syntax": "curl / curl node-07"
+        },
+        {
+          "cmd": "ls",
+          "desc": "列出本地对象目录",
+          "syntax": "ls / ls diary"
+        },
+        {
+          "cmd": "cat",
+          "desc": "读取只读文本对象",
+          "syntax": "cat <文件名> / cat diary/03-17.txt"
+        },
+        {
+          "cmd": "grep",
+          "desc": "过滤本地记录行",
+          "syntax": "grep <关键词>"
+        },
+        {
+          "cmd": "diff",
+          "desc": "对比两组本地对象",
+          "syntax": "diff config.old base / diff sensor base / diff clock log"
+        },
+        {
+          "cmd": "base",
+          "desc": "基准-0 原始参数",
+          "syntax": "base / base --calibrate / base --inject 校验位:偏移量"
+        },
+        {
+          "cmd": "hint",
+          "desc": "提示阶梯",
+          "syntax": "hint 1 / hint 2 / hint 3 / hint <组> <级别>"
+        },
+        {
+          "cmd": "clear",
+          "desc": "清屏",
+          "syntax": "clear"
+        },
+        {
+          "cmd": "reset",
+          "desc": "重置本机会话",
+          "syntax": "reset"
+        }
+      ]
+    },
+    {
+      "title": "参数说明",
+      "rows": [
+        {
+          "cmd": "--time",
+          "desc": "按时间轴索引筛选",
+          "syntax": ""
+        },
+        {
+          "cmd": "--node",
+          "desc": "按探头节点编号筛选",
+          "syntax": ""
+        },
+        {
+          "cmd": "--q",
+          "desc": "检索关键词（含备注）",
+          "syntax": ""
+        },
+        {
+          "cmd": "--export",
+          "desc": "导出单条记录（需 operator 权限）",
+          "syntax": ""
+        },
+        {
+          "cmd": "--archive",
+          "desc": "列出归档消息",
+          "syntax": ""
+        },
+        {
+          "cmd": "--auto off",
+          "desc": "关闭自动校准程序（需 operator 权限）",
+          "syntax": ""
+        },
+        {
+          "cmd": "--inject",
+          "desc": "注入强制偏移（需 operator 权限）",
+          "syntax": ""
+        }
+      ]
+    }
+  ],
+  "hidden": [
+    "[已划去] auth elevate <凭证> —— 需要交接凭证",
+    "[已划去] base --write"
+  ],
+  "notes": [
+    "完整性以末位为准。",
+    "干涉图样以条纹计数，不以亮度计数。",
+    "手册不解释任何东西。若必须，可用 hint 1 / 2 / 3。",
+    "偏移量字段未标定量程。"
+  ],
+  "unmounted": "无未挂载模块。全部命令已挂载于当前终端会话。"
+}

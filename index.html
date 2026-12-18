@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!-- 基准-0 / 观测站 · 本地工作机 -->
+<!-- 交接流程由终端被打开时自动运行，不解释、不引导、不替你做决定 -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>基准-0 / 观测站 · 本地工作机</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/desktop.css">
+</head>
+<body>
+
+<div id="desktop">
+  <div id="wallpaper" aria-hidden="true"></div>
+  <div id="scan" aria-hidden="true"></div>
+
+  <!-- 桌面角标 -->
+  <div id="corner" aria-hidden="true">
+    <span>LOCAL WORKSTATION</span>
+    <span id="corner-session">SESSION : UNASSIGNED</span>
+  </div>
+
+  <!-- 图标网格 -->
+  <main id="icons" aria-label="桌面图标"></main>
+
+  <!-- 窗口层 -->
+  <div id="windows"></div>
+
+  <!-- 不打断的制式反馈 -->
+  <div id="notice" class="notice gone" role="status"></div>
+</div>
+
+<!-- 任务栏 -->
+<footer id="taskbar">
+  <span class="tb-brand"><span class="tb-mark">▣</span><span id="tb-brand-text">基准-0 / 本地工作机</span></span>
+  <div id="tb-items"></div>
+  <div class="tb-right">
+    <span id="tb-perm" class="tb-chip">PERM: —</span>
+    <span id="tb-frame" class="tb-chip">FRAME: 基准-0</span>
+    <span id="tb-clock" class="tb-chip">--:--:--</span>
+    <button id="tb-help" class="tb-chip tb-help" type="button" title="提示">?</button>
+  </div>
+</footer>
+
+<script src="js/desktop.js"></script>
+</body>
+</html>

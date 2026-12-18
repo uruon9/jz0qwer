@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="grid-fine" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1d2b33" stroke-width="1"/>
+    </pattern>
+    <pattern id="grid-major" width="200" height="200" patternUnits="userSpaceOnUse">
+      <path d="M 200 0 L 0 0 0 200" fill="none" stroke="#2a3c46" stroke-width="1"/>
+      <circle cx="0" cy="0" r="2" fill="#39505c"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d151a"/>
+      <stop offset="0.55" stop-color="#101a20"/>
+      <stop offset="1" stop-color="#0b1216"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#1b3239" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#0b1216" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 石墨底 + 极淡冷光 -->
+  <rect width="1600" height="1000" fill="url(#fade)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <rect width="1600" height="1000" fill="url(#grid-fine)"/>
+  <rect width="1600" height="1000" fill="url(#grid-major)"/>
+
+  <!-- 基准线：贯穿全屏的唯一水平约束 -->
+  <line x1="0" y1="376" x2="1600" y2="376" stroke="#4a7d84" stroke-width="1" opacity="0.5"/>
+  <line x1="0" y1="374" x2="1600" y2="374" stroke="#4a7d84" stroke-width="1" opacity="0.16"/>
+  <text x="264" y="366" fill="#5b8a90" font-family="monospace" font-size="13" letter-spacing="3" opacity="0.72">BASELINE  0  /  基准-0</text>
+  <text x="1450" y="366" fill="#5b8a90" font-family="monospace" font-size="12" letter-spacing="2" opacity="0.5">Δ +0.037</text>
+
+  <!-- 左侧刻度 -->
+  <g fill="#4b6a73" font-family="monospace" font-size="11" opacity="0.42">
+    <text x="264" y="204">+0.040</text>
+    <text x="264" y="404">+0.037</text>
+    <text x="264" y="604">+0.034</text>
+    <text x="264" y="804">+0.031</text>
+  </g>
+  <g stroke="#3d5c65" stroke-width="1" opacity="0.45">
+    <line x1="336" y1="200" x2="352" y2="200"/><line x1="336" y1="400" x2="352" y2="400"/>
+    <line x1="336" y1="600" x2="352" y2="600"/><line x1="336" y1="800" x2="352" y2="800"/>
+  </g>
+  <text x="264" y="944" fill="#3d5c65" font-family="monospace" font-size="11" letter-spacing="2" opacity="0.55">CONVERGE LIMIT 0.040</text>
+
+  <!-- 底部时间轴刻度 -->
+  <g stroke="#37525b" stroke-width="1" opacity="0.5">
+    <line x1="160" y1="956" x2="160" y2="972"/><line x1="360" y1="956" x2="360" y2="972"/>
+    <line x1="560" y1="956" x2="560" y2="972"/><line x1="760" y1="956" x2="760" y2="972"/>
+    <line x1="960" y1="956" x2="960" y2="972"/><line x1="1160" y1="956" x2="1160" y2="972"/>
+    <line x1="1360" y1="956" x2="1360" y2="972"/>
+  </g>
+  <g fill="#3d5c65" font-family="monospace" font-size="11" opacity="0.5">
+    <text x="148" y="990">0201</text><text x="348" y="990">0203</text>
+    <text x="548" y="990">0205</text><text x="748" y="990">0207</text>
+    <text x="948" y="990">0209</text><text x="1148" y="990">0211</text>
+    <text x="1348" y="990">0213</text>
+  </g>
+
+  <!-- 十字准线 / 观测点 -->
+  <g stroke="#4b7a80" stroke-width="1" opacity="0.38">
+    <line x1="1120" y1="300" x2="1240" y2="300"/>
+    <line x1="1120" y1="420" x2="1240" y2="420"/>
+    <line x1="1180" y1="240" x2="1180" y2="480"/>
+  </g>
+  <g fill="none" stroke="#436c73" opacity="0.2">
+    <circle cx="1180" cy="360" r="76"/><circle cx="1180" cy="360" r="128"/>
+    <circle cx="1180" cy="360" r="182"/>
+  </g>
+  <circle cx="1180" cy="360" r="3" fill="#67979c" opacity="0.6"/>
+  <text x="1252" y="356" fill="#4b7a80" font-family="monospace" font-size="11" letter-spacing="2" opacity="0.5">OBS / 04</text>
+  <text x="1252" y="374" fill="#4b7a80" font-family="monospace" font-size="11" letter-spacing="2" opacity="0.38">NO ANOMALY</text>
+
+  <!-- 角标：工作机身份，低对比度 -->
+  <g font-family="monospace" opacity="0.42">
+    <text x="1180" y="812" fill="#5f8b90" font-size="58" letter-spacing="10">基准-0</text>
+    <text x="1184" y="844" fill="#4b7077" font-size="14" letter-spacing="6">OBSERVATION STATION / LOCAL WORKSTATION</text>
+    <text x="1184" y="868" fill="#3d5c65" font-size="12" letter-spacing="4">TERMINAL SESSION : UNASSIGNED</text>
+  </g>
+
+  <!-- 四角定位框 -->
+  <g fill="none" stroke="#4a7078" stroke-width="1" opacity="0.4">
+    <path d="M 16 16 H 56 M 16 16 V 56"/>
+    <path d="M 1584 16 H 1544 M 1584 16 V 56"/>
+    <path d="M 16 984 H 56 M 16 984 V 944"/>
+    <path d="M 1584 984 H 1544 M 1584 984 V 944"/>
+  </g>
+</svg>
